@@ -30,12 +30,12 @@
         {
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
+            this.button5 = new System.Windows.Forms.Button();
+            this.button4 = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.button2 = new System.Windows.Forms.Button();
+            this.button1 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -52,6 +52,7 @@
             // 
             // groupBox1
             // 
+            this.groupBox1.BackColor = System.Drawing.SystemColors.ActiveBorder;
             this.groupBox1.Controls.Add(this.button6);
             this.groupBox1.Controls.Add(this.button5);
             this.groupBox1.Controls.Add(this.button4);
@@ -66,41 +67,14 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Menu for Renting";
             // 
-            // button1
+            // button6
             // 
-            this.button1.Location = new System.Drawing.Point(119, 116);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(226, 31);
-            this.button1.TabIndex = 0;
-            this.button1.Text = "Renting Monitoring";
-            this.button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(119, 77);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(226, 33);
-            this.button2.TabIndex = 1;
-            this.button2.Text = "Rent Equipment Form";
-            this.button2.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(119, 153);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(226, 29);
-            this.button3.TabIndex = 2;
-            this.button3.Text = "Returning Equipment Form";
-            this.button3.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(119, 43);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(226, 28);
-            this.button4.TabIndex = 3;
-            this.button4.Text = "List of Equipment";
-            this.button4.UseVisualStyleBackColor = true;
+            this.button6.Location = new System.Drawing.Point(119, 223);
+            this.button6.Name = "button6";
+            this.button6.Size = new System.Drawing.Size(226, 29);
+            this.button6.TabIndex = 5;
+            this.button6.Text = "Item Damage Report";
+            this.button6.UseVisualStyleBackColor = true;
             // 
             // button5
             // 
@@ -111,14 +85,41 @@
             this.button5.Text = "New Item Request";
             this.button5.UseVisualStyleBackColor = true;
             // 
-            // button6
+            // button4
             // 
-            this.button6.Location = new System.Drawing.Point(119, 223);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(226, 29);
-            this.button6.TabIndex = 5;
-            this.button6.Text = "Item Damage Report";
-            this.button6.UseVisualStyleBackColor = true;
+            this.button4.Location = new System.Drawing.Point(119, 43);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(226, 28);
+            this.button4.TabIndex = 3;
+            this.button4.Text = "List of Equipment";
+            this.button4.UseVisualStyleBackColor = true;
+            // 
+            // button3
+            // 
+            this.button3.Location = new System.Drawing.Point(119, 153);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(226, 29);
+            this.button3.TabIndex = 2;
+            this.button3.Text = "Returning Equipment Form";
+            this.button3.UseVisualStyleBackColor = true;
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(119, 77);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(226, 33);
+            this.button2.TabIndex = 1;
+            this.button2.Text = "Rent Equipment Form";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(119, 116);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(226, 31);
+            this.button1.TabIndex = 0;
+            this.button1.Text = "Renting Monitoring";
+            this.button1.UseVisualStyleBackColor = true;
             // 
             // Main
             // 
